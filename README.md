@@ -1,2 +1,0 @@
-# go-stock
-go-stock
